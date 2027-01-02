@@ -46,7 +46,7 @@
     "node": ">= 22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.1",
+    "@iobroker/adapter-core": "^3.5.0",
     "axios": "^1.19.0",
     "country-list-js": "^3.1.8",
     "csvtojson": "^2.0.14"
